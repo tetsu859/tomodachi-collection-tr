@@ -1,0 +1,189 @@
+TOMODACHI COLLECTION TÜRKÇE YAMA v1.0
+
+Nintendo DS oyunu Tomodachi Collection (Japonya) için ticari olmayan,
+tam Türkçe hayran çevirisi.
+
+Sürüm: v1.0, 10.12.2026
+
+Bu paket yalnızca yama dosyasını içerir. Oyunun kendisi (ROM) yoktur
+ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
+
+------------------------------------------------------------
+UYUMLU SÜRÜM
+------------------------------------------------------------
+
+Oyun          Tomodachi Collection (Japan) (Rev 1)
+Oyun kodu     CCUJ, sürüm 1
+Dosya boyutu  67.108.864 bayt (64 MB)
+SHA-1         f37d5ff0e3444cf3fab38890efb71f4f14c96994
+
+Yama yalnızca bu sürümde çalışır. Başka bir baskı (ilk baskı dahil) ya
+da önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara
+uygulanamaz.
+
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri:
+1d562f9c8cae95d5e24b009483ef30d5df16c592
+
+------------------------------------------------------------
+İNDİRME
+------------------------------------------------------------
+
+Releases
+(https://github.com/tetsu859/tomodachi-collection-tr/releases)
+sayfasından en son sürümü indirin ya da doğrudan patch/
+(https://github.com/tetsu859/tomodachi-collection-tr/tree/main/patch)
+klasöründeki .xdelta dosyasını alın.
+
+------------------------------------------------------------
+NASIL UYGULANIR
+------------------------------------------------------------
+
+Tarayıcıdan (önerilen, program kurmadan):
+1. https://tetsu859.com/tomodachi-collection/ adresini açın.
+2. Ayrıntılar düğmesine basın (klavyede L).
+3. Tarayıcıda yamala bölümünde ROM'unu seç ile kendi Tomodachi
+   Collection (Japan) (Rev 1).nds dosyanızı seçin.
+4. Site ROM'u tanır: doğru sürümse yamalar; yanlış sürümse, başka bir
+   oyunsa ya da zaten Türkçe sürümse bunu söyler ve yamalamaz.
+5. Yamalı ROM'u indir düğmesine basın; dosya Tomodachi Collection
+   (TR).nds adıyla iner. Site çıkan dosyanın SHA-1 değerini de
+   denetler.
+
+ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır,
+hiçbir sunucuya gönderilmez. Chromium tabanlı tarayıcıda denendi;
+Safari ve Firefox'ta denenmedi. Telefonda büyük oyunlarda bellek
+yetmeyebilir; o zaman aşağıdaki araçlardan birini kullanın.
+
+Başka araçlarla:
+- Windows: Delta Patcher
+  (https://github.com/marco-calautti/DeltaPatcher) ile Original file
+  olarak ROM'u, XDelta patch olarak yama dosyasını seçip Apply patch'e
+  basın. Önce ROM'unuzun yedeğini alın.
+- Android: UniPatcher uygulamasıyla ROM'u ve yama dosyasını seçip
+  uygulayın.
+- Linux / macOS: şu komutla:
+
+xdelta3 -d -s "Tomodachi Collection (Japan) (Rev 1).nds" "Tomodachi Collection TR v1.0.xdelta" "Tomodachi Collection (TR).nds"
+
+------------------------------------------------------------
+NELER ÇEVRİLDİ
+------------------------------------------------------------
+
+- Mii konuşmaları, dertler, haberler, meslek falları, şarkı yazma
+  kelimeleri, mini içerikler, menüler ve bütün ekran yazıları
+- Yemek, kıyafet ve eşya adları
+- Harita kartları, haber ve meslek resimleri, dükkân ve liste
+  grafikleri, saat (ÖÖ/ÖS), para simgesi ¥
+- Klavyeye ğ, Ğ, ı, İ, ş, Ş eklendi: Mii'lere ve adaya Türkçe ad
+  verebilirsiniz
+- Uzun kişilik adlarının sığması için ekran yerleşimi düzenlendi
+
+Sesler Japonca kaldı. Mii'ler yazdığınız Latin harfli adları Japonca
+okunuşa yakın biçimde seslendirir.
+
+------------------------------------------------------------
+NEREDE ÇALIŞIR
+------------------------------------------------------------
+
+Ortam      Durum
+melonDS    denendi
+DeSmuME    denenmedi
+Flaş kart  denenmedi
+DSi        denenmedi
+3DS        denenmedi
+
+Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz
+demek değil, bizim denemediğimiz demektir; denediyseniz Issues
+(https://github.com/tetsu859/tomodachi-collection-tr/issues)
+bölümünden bildirin.
+
+------------------------------------------------------------
+BİLİNEN EKSİKLER
+------------------------------------------------------------
+
+- Arkadaş Listesi'ndeki harf sekmeleri (あ か さ ...) Japonca kaldı.
+  Latin harfli adlar "Diğer" sekmesinde listelenir.
+- Şarkı sözlerinde ni, wa, no gibi ekler karaoke uyumu için Japonca
+  okunuşla bırakıldı.
+- Eşya ve kıyafetlerin 3B dokularındaki yazılar ve "OPEN!", "SALE"
+  gibi orijinalde de İngilizce olan yazılar değiştirilmedi.
+- Para tutarları oyun tarafından "9,300 ¥" biçiminde (virgülle)
+  basılır.
+
+------------------------------------------------------------
+TEST
+------------------------------------------------------------
+
+melonDS ile test edildi: ilk açılış ve ada kurulumu, Mii oluşturma,
+haberler ve Mii Haber, Belediye, dükkânlar, meslek falı, şarkı yazma
+ve söyleme, oylama, Sıralama Panosu, Soru Salonu, Uyum Ölçer.
+
+Oyun içinde henüz görülmeyenler: dert çözme, Dome konseri, iş haberi
+ve mini içerikler. Gerçek konsolda (flaş kart), DSi'de, 3DS'te ve
+kablosuz iletişimde denenmedi. Bu sahnelerden gelen bildirimler
+özellikle değerli.
+
+------------------------------------------------------------
+KAYIT DOSYASI
+------------------------------------------------------------
+
+Japonca sürümde başladığınız adaya devam edebilirsiniz. .sav
+dosyasının adını yamalı ROM'un adıyla aynı yapın (ör. Tomodachi
+Collection (TR).sav).
+
+Emülatör kayıt anları (save state) kullanmayın; oyun yalnız
+Belediye'de kaydeder.
+
+Güncelleme: Yeni sürümün tam yaması yine temiz (orijinal) ROM'a
+uygulanır, eski Türkçe ROM'a değil. Adında "güncelleme" olan küçük bir
+yama çıkarsa o yalnız bir önceki Türkçe sürüme uygulanır. Yamalayıcı
+hata verdiyse çıkan dosyayı silin, kullanmayın: hata verse bile yarım,
+bozuk bir dosya bırakabilir. Doğru sonucun SHA-1 değeri Uyumlu sürüm
+bölümünde ve OKUBENI.txt dosyasında yazar. Güncellemeden önce oyunun
+içinden kaydedin; yeni ROM'a eskisinin adını verin ya da .sav
+dosyasının adını yeni ROM'un adına çevirin.
+
+------------------------------------------------------------
+HATA BİLDİRİMİ
+------------------------------------------------------------
+
+Yazım hatası, taşan ya da kesilen satır, Japonca kalan bir yer ya da
+donma görürseniz Issues
+(https://github.com/tetsu859/tomodachi-collection-tr/issues) bölümüne
+ekran görüntüsüyle ve oyunun hangi ekranında olduğunu belirterek
+yazın.
+
+Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da
+konsol), oyunun neresinde olduğunu ve ne gördüğünüzü sorar.
+
+------------------------------------------------------------
+SÜRÜM NOTLARI
+------------------------------------------------------------
+
+- v1.0 (10.12.2026): ilk sürüm
+
+Ayrıntılar SURUM_NOTLARI.md
+(https://github.com/tetsu859/tomodachi-collection-tr/blob/main/SURUM_NOTLARI.md)
+dosyasında.
+
+------------------------------------------------------------
+YASAL NOT
+------------------------------------------------------------
+
+Bu ticari olmayan bir hayran çevirisidir. Tomodachi Collection
+Nintendo'ya aittir. Bu paket oyun verisi içermez. Yama ve yamalı ROM
+satılamaz.
+
+------------------------------------------------------------
+ÖBÜR ÇEVİRİLER
+------------------------------------------------------------
+
+Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama:
+https://tetsu859.com/
+
+Oyun                                      Sürüm  Depo
+Trace Memory                              v1.0  trace-memory-tr (https://github.com/tetsu859/trace-memory-tr)
+Professor Layton and the Curious Village  v1.0  professor-layton-tr (https://github.com/tetsu859/professor-layton-tr)
+Tomodachi Collection                      v1.0  tomodachi-collection-tr (https://github.com/tetsu859/tomodachi-collection-tr)
+Hotel Dusk: Room 215                      v1.0  hotel-dusk-tr (https://github.com/tetsu859/hotel-dusk-tr)
+Chrono Trigger                            v0.9 (test sürümü)  chrono-trigger-tr (https://github.com/tetsu859/chrono-trigger-tr)
