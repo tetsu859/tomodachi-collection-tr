@@ -2,7 +2,7 @@
 
 Nintendo DS oyunu **Tomodachi Collection** (Japonya) için ticari olmayan, tam Türkçe hayran çevirisi.
 
-**Sürüm:** v1.0, 10.12.2026
+**Sürüm:** v1.1, 23.12.2026
 
 Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve paylaşılmaz. Yamayı kendi oyun kopyanıza uygulamanız gerekir.
 
@@ -22,7 +22,7 @@ Bu depo **yalnızca yama dosyasını** içerir. Oyunun kendisi (ROM) yoktur ve p
 
 Yama **yalnızca bu sürümde** çalışır. Başka bir baskı (ilk baskı dahil) ya da önceden değiştirilmiş kopyalar farklı dosyalardır, yama bunlara uygulanamaz.
 
-Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `1d562f9c8cae95d5e24b009483ef30d5df16c592`
+Yamalandıktan sonra çıkan dosyanın SHA-1 değeri: `6629800572aa028baa0e2db082ee25fb964c49ad`
 
 ## İndirme
 
@@ -45,14 +45,18 @@ ROM'unuz cihazınızdan çıkmaz: yama tarayıcının içinde uygulanır, hiçbi
 - **Linux / macOS:** şu komutla:
 
 ```
-xdelta3 -d -s "Tomodachi Collection (Japan) (Rev 1).nds" "Tomodachi Collection TR v1.0.xdelta" "Tomodachi Collection (TR).nds"
+xdelta3 -d -s "Tomodachi Collection (Japan) (Rev 1).nds" "Tomodachi Collection TR v1.1.xdelta" "Tomodachi Collection (TR).nds"
 ```
+
+### v1.0'dan güncelleme
+v1.0'ı kurduysanız küçük güncelleme yamasını o ROM'a uygulayabilirsiniz: `Tomodachi Collection TR v1.0 - v1.1 (güncelleme).xdelta`. Yalnız v1.0 Türkçe ROM'a uygulanır (SHA-1 `1d562f9c8cae95d5e24b009483ef30d5df16c592`). Emin değilseniz temiz ROM'a tam yamayı uygulayın.
 
 ## Neler çevrildi
 
 - Mii konuşmaları, dertler, haberler, meslek falları, şarkı yazma kelimeleri, mini içerikler, menüler ve bütün ekran yazıları
 - Yemek, kıyafet ve eşya adları
 - Harita kartları, haber ve meslek resimleri, dükkân ve liste grafikleri, saat (ÖÖ/ÖS), para simgesi ¥
+- Arkadaş Listesi'ndeki harf sekmeleri (A-B, C-D ... U-Z)
 - Klavyeye ğ, Ğ, ı, İ, ş, Ş eklendi: Mii'lere ve adaya Türkçe ad verebilirsiniz
 - Uzun kişilik adlarının sığması için ekran yerleşimi düzenlendi
 
@@ -72,14 +76,13 @@ Tablo sitedeki Ayrıntılar penceresiyle aynıdır. "denenmedi" çalışmaz deme
 
 ## Bilinen eksikler
 
-- Arkadaş Listesi'ndeki harf sekmeleri (あ か さ ...) Japonca kaldı. Latin harfli adlar "Diğer" sekmesinde listelenir.
 - Şarkı sözlerinde ni, wa, no gibi ekler karaoke uyumu için Japonca okunuşla bırakıldı.
 - Eşya ve kıyafetlerin 3B dokularındaki yazılar ve "OPEN!", "SALE" gibi orijinalde de İngilizce olan yazılar değiştirilmedi.
 - Para tutarları oyun tarafından "9,300 ¥" biçiminde (virgülle) basılır.
 
 ## Test
 
-melonDS ile test edildi: ilk açılış ve ada kurulumu, Mii oluşturma, haberler ve Mii Haber, Belediye, dükkânlar, meslek falı, şarkı yazma ve söyleme, oylama, Sıralama Panosu, Soru Salonu, Uyum Ölçer.
+melonDS ile test edildi: ilk açılış ve ada kurulumu, Mii oluşturma, haberler ve Mii Haber, Belediye, dükkânlar, meslek falı, şarkı yazma ve söyleme, oylama, Sıralama Panosu, Soru Salonu, Uyum Ölçer, Arkadaş Listesi.
 
 Oyun içinde henüz görülmeyenler: dert çözme, Dome konseri, iş haberi ve mini içerikler. Gerçek konsolda (flaş kart), DSi'de, 3DS'te ve kablosuz iletişimde denenmedi. Bu sahnelerden gelen bildirimler özellikle değerli.
 
@@ -99,6 +102,7 @@ Bildirim formu yama sürümünü, nerede oynadığınızı (emülatör ya da kon
 
 ## Sürüm notları
 
+- **v1.1** (23.12.2026): Arkadaş Listesi harf sekmeleri Türkçe
 - **v1.0** (10.12.2026): ilk sürüm
 
 Ayrıntılar [SURUM_NOTLARI.md](SURUM_NOTLARI.md) dosyasında.
@@ -114,7 +118,8 @@ Bütün yamalar, ekran görüntüleri ve tarayıcıda yamalama: **[https://tetsu
 | Oyun | Sürüm | Depo |
 |---|---|---|
 | Trace Memory | v1.0 | [trace-memory-tr](https://github.com/tetsu859/trace-memory-tr) |
-| Professor Layton and the Curious Village | v1.0 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
-| Tomodachi Collection | v1.0 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
+| Professor Layton and the Curious Village | v1.1 | [professor-layton-tr](https://github.com/tetsu859/professor-layton-tr) |
+| Tomodachi Collection | v1.1 | [tomodachi-collection-tr](https://github.com/tetsu859/tomodachi-collection-tr) |
 | Hotel Dusk: Room 215 | v1.0 | [hotel-dusk-tr](https://github.com/tetsu859/hotel-dusk-tr) |
 | Chrono Trigger | v0.9 (test sürümü) | [chrono-trigger-tr](https://github.com/tetsu859/chrono-trigger-tr) |
+| Pokémon Black | v0.3.3 (beta) | [pokemon-black-tr](https://github.com/tetsu859/pokemon-black-tr) |
